@@ -165,6 +165,17 @@ This sample uses `FakeAgentClient` so anyone can clone and run it offline immedi
 
 ---
 
+## Screenshots
+
+| Before (Plain Text) | After (Native A2UI Card) |
+| :---: | :---: |
+| <img src="docs/screenshots/plain-text.png" width="260" alt="Plain Text Mode" /> | <img src="docs/screenshots/order-card.png" width="260" alt="A2UI Order Card" /> |
+
+| Order Confirmed (In-Place) | Hallucination Safety Fallback |
+| :---: | :---: |
+| <img src="docs/screenshots/confirmed.png" width="260" alt="Order Confirmed" /> | <img src="docs/screenshots/hallucination.png" width="260" alt="Hallucination Fallback" /> |
+
+
 ## Official References
 
 - [What's new in the Jetpack Compose November '26 release](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release)
