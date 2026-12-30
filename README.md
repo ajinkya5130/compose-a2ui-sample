@@ -4,6 +4,46 @@
 
 A simple, beginner-friendly Android sample app showing how the **Jetpack Compose Agent-to-UI (A2UI) renderer** turns structured JSON from an AI agent into **native Material 3 Jetpack Compose UI**—with **zero arbitrary code execution**, **no WebViews**, and **no API keys required**.
 
+## When & Why to Use A2UI
+
+Use **A2UI** when an AI agent needs to show interactive UI (cards, pickers, forms, buttons) that adapts dynamically to what the user just asked—without hardcoding every possible screen ahead of time.
+
+### Real-World Use Cases (Where Plain Text Fails)
+
+#### 1. Food & Shopping Assistants *(e.g. Swiggy, Zomato, or this Coffee sample)*
+> **User:** *"Order a veg meal for 2 under ₹500."*
+
+- **Plain text:** Returns a long list and asks you to type your choices back.
+- **A2UI:** Renders tappable item cards, quantity/add-on pickers, live price updates, and a **Place Order** button right inside the chat.
+
+#### 2. Travel & Booking Flows *(flights, hotels, trains, cabs)*
+> **User:** *"Find me a morning flight from Pune to Delhi next Friday."*
+
+- **A2UI:** Shows flight option cards → user taps one → the **same screen morphs** into a seat picker → then a boarding/confirmation summary.
+
+#### 3. Smart Customer Support *(banking, payments, delivery)*
+> **User:** *"My last UPI payment failed."*
+
+- Instead of making the user dig through 5 menus, the AI dynamically renders the **exact form needed for that issue**: pick the transaction, choose refund vs. retry, and confirm.
+
+#### 4. On-Demand Analytics & Tools
+> **User:** *"Compare my food vs. travel spending this month."*
+
+- **A2UI:** Combines your app's own metric badges, filter chips, and chart components to build a custom answer card on the fly.
+
+#### 5. Faster Server-Driven Experiments *(no Play Store update)*
+- Your backend team can rearrange existing catalog components or tweak prompts, copy, and flows instantly—while keeping **100% native Compose performance**, brand styling, and **zero arbitrary code risk**.
+
+---
+
+### Quick Rule: A2UI vs. Normal Compose
+
+| Use **A2UI** when… | Use **normal Compose screens** when… |
+|---|---|
+| An AI agent decides *which* card or form to show next | The flow is fixed and identical for everyone (Login, Settings, Profile) |
+| You want interactive chat replies instead of walls of text | No AI/agent is involved |
+| You need strict safety (only whitelisted components render) | You need pixel-perfect, complex custom animations or games |
+
 ---
 
 ## What You'll Learn From This Sample
