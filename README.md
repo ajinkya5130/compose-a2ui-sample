@@ -169,7 +169,7 @@ This sample uses `FakeAgentClient` so anyone can clone and run it offline immedi
 
 | Before (Plain Text) | After (Native A2UI Card) |
 | :---: | :---: |
-| <img src="docs/screenshots/plain-text.png" width="260" alt="Plain Text Mode" /> | <img src="docs/screenshots/order-card.png" width="260" alt="A2UI Order Card" /> |
+| <img src="docs/screenshots/plain_text.png" width="260" alt="Plain Text Mode" /> | <img src="docs/screenshots/order_card.png" width="260" alt="A2UI Order Card" /> |
 
 | Order Confirmed (In-Place) | Hallucination Safety Fallback |
 | :---: | :---: |
